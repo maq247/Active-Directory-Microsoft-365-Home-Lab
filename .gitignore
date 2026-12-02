@@ -1,0 +1,30 @@
+# --- From the guide ---
+*.log
+onboarding-log.csv
+*.vdi
+*.iso
+
+# --- Added (Claude): other VM / image files that are far too big for GitHub ---
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.sav
+*.wim
+*.esd
+
+# --- Added (Claude): files that can hold secrets or device identifiers ---
+# Autopilot hardware hash: identifies a device, don't publish it
+AutopilotHWID.csv
+*.hwid.csv
+# Any local notes with real passwords / keys
+*secret*
+*password*.txt
+.env
+
+# --- Added (Claude): editor and Windows clutter ---
+.vscode/
+Thumbs.db
+desktop.ini
+~$*
